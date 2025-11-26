@@ -1,0 +1,415 @@
+:root {
+  --bg: #f3eee8;
+  --panel: #ffffff;
+  --accent: #fa6363;
+}
+
+/* WRAPPER */
+.pp-wrapper {
+  width: 100%;
+  padding-top: 160px;
+  padding-bottom: 140px;
+  background: var(--bg);
+}
+
+/* GRID — LEFT BIG + RIGHT BIG */
+.pp-grid {
+  max-width: 1550px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 80px;
+  padding: 0 40px; /* Add desktop padding */
+}
+
+/* LEFT PANEL (BIGGER) */
+.pp-left {}
+
+.pp-main-img-box {
+  width: 100%;
+  background: var(--panel);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 12px 45px rgba(0,0,0,0.12);
+}
+
+.pp-main-img {
+  width: 100%;
+  height: 660px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* Thumbnails */
+.pp-thumbs {
+  display: flex;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.pp-thumb {
+  min-width: 120px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 12px;
+  background: white;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.pp-thumb.active {
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px rgba(250,99,99,0.35);
+}
+
+.pp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* RIGHT PANEL (BIGGER) */
+.pp-right {
+  background: var(--panel);
+  padding: 36px;
+  border-radius: 18px;
+  border: 1px solid #e7dfd8;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.09);
+}
+
+.pp-breadcrumb {
+  font-size: 14px;
+  color: #777;
+}
+
+.pp-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 14px 0;
+}
+
+.pp-sub {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 16px;
+}
+
+/* PRICE */
+.pp-price-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.pp-price {
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.pp-mrp {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.pp-disc {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.pp-emi {
+  margin-top: 12px;
+  color: #777;
+}
+
+.pp-label {
+  margin-top: 24px;
+  font-weight: 600;
+}
+
+.pp-pin-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.pp-pin-row input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.pp-pin-row button {
+  padding: 12px 20px;
+  background: #222;
+  color: white;
+  border-radius: 10px;
+}
+
+.pp-acc {
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+/* BOTTOM ADD TO CART (FIXED BAR) */
+.pp-bottom {
+  position: fixed; /* Changed from relative/left/right/bottom to fixed */
+  left: 0; right: 0; bottom: 0;
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  padding: 20px 32px;
+  box-shadow: 0 -5px 30px rgba(0,0,0,0.15);
+  z-index: 999;
+}
+
+.pp-qty-box {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 12px 20px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+.pp-qty-box button {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  background: white;
+  font-size: 20px;
+}
+
+.pp-add-btn {
+  background: var(--accent);
+  color: white;
+  padding: 18px 48px;
+  font-size: 22px;
+  font-weight: 700;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Fix ALL product title links */
+.product-grid a,
+.product-grid a:visited {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+
+/* ---------------- SIMILAR PRODUCTS ---------------- */
+.similar-wrapper {
+  margin-top: 80px;
+  padding-bottom: 80px;
+  max-width: 1550px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.similar-heading {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  padding-left: 50px; /* Aligned with desktop grid padding */
+}
+
+.similar-track {
+  display: flex;
+  gap: 26px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 50px; /* Aligned with desktop grid padding */
+  cursor: grab;
+
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.similar-track::-webkit-scrollbar {
+  display: none;
+}
+
+.similar-track.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+/* CARD — (5 per row desktop) */
+.sim-card {
+  min-width: calc(20% - 26px); 
+  max-width: calc(20% - 26px);
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  text-decoration: none;
+  color: inherit;
+  transition: 0.25s ease;
+}
+
+.sim-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+}
+
+.sim-img-box {
+  width: 100%;
+  height: 230px; 
+  overflow: hidden;
+}
+
+.sim-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.35s ease;
+}
+
+.sim-card:hover img {
+  transform: scale(1.06);
+}
+
+.sim-title {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 14px 4px;
+}
+
+.sim-info {
+  font-size: 13px;
+  padding: 0 14px;
+  color: #777;
+}
+
+.sim-price-row {
+  padding: 12px 14px 16px;
+}
+
+.sim-price {
+  font-weight: 700;
+  font-size: 16px;
+  color: #d64030;
+}
+
+/* ⭐ RESPONSIVE FIXES ⭐ */
+
+/* Tablet/Small Laptop (Max 1200px) */
+@media (max-width: 1200px) {
+  .pp-grid {
+    gap: 40px;
+    padding: 0 20px;
+  }
+  .pp-main-img {
+    height: 500px; /* Reduce image height slightly */
+  }
+}
+
+/* Mobile (Max 900px) */
+@media (max-width: 900px) {
+  .pp-wrapper {
+    padding-top: 140px; /* Reduced top padding */
+    padding-bottom: 100px;
+  }
+  
+  /* 💥 FIX 1: Stack layout in one column */
+  .pp-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 0 15px;
+  }
+  
+  /* Image Panel */
+  .pp-main-img-box {
+    padding: 10px;
+    box-shadow: none;
+  }
+  .pp-main-img {
+    height: 400px; /* Smaller main image */
+  }
+  
+  /* Thumbnails */
+  .pp-thumbs {
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+  }
+  .pp-thumb {
+    min-width: 80px;
+    height: 60px;
+    flex-shrink: 0;
+    padding: 3px;
+    scroll-snap-align: start;
+  }
+
+  /* Right Panel (Details) */
+  .pp-right {
+    padding: 20px;
+    box-shadow: none;
+  }
+  .pp-title {
+    font-size: 28px;
+  }
+  .pp-price {
+    font-size: 30px;
+  }
+  
+  /* 💥 FIX 2: Fixed Bottom Bar (Full Width/Stacked) */
+  .pp-bottom {
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 15px;
+  }
+  .pp-qty-box {
+    width: 100%;
+    justify-content: space-around;
+    padding: 10px 0;
+  }
+  .pp-add-btn {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 18px;
+  }
+  
+  /* ---------------- SIMILAR PRODUCTS FIXES ---------------- */
+  .similar-wrapper {
+    margin-top: 40px;
+    padding-bottom: 40px;
+  }
+  .similar-heading {
+    font-size: 24px;
+    padding-left: 15px; /* Aligned with new mobile padding */
+  }
+  .similar-track {
+    padding: 10px 15px; /* Aligned with new mobile padding */
+  }
+  
+  /* Final tweak to show 2 columns */
+  .sim-card {
+    min-width: calc(50% - 15px); 
+    max-width: calc(50% - 15px);
+  }
+  .sim-img-box {
+    height: 150px; 
+  }
+}
+
+/* Smallest Phone (Max 480px) */
+@media (max-width: 480px) {
+    .sim-card {
+        min-width: 100%; /* Single card per row */
+        max-width: 100%;
+    }
+    .pp-price-row {
+        gap: 8px;
+    }
+}

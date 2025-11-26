@@ -1,0 +1,455 @@
+[
+  {
+    "id": 1,
+    "name": "Cylora",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "tag": "new",
+    "description": "Cylora blends natural motifs with contemporary design to create an elegant accent for home and office.",
+    "dimensions": "700 x 300 x 300 MM"
+  },
+  {
+    "id": 2,
+    "name": "Linea",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "tag": "premium",
+    "description": "Linea is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "750 x 550 x 275 MM"
+  },
+  {
+    "id": 3,
+    "name": "Hanging Garden",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Hanging Garden is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "300 x 270 x 110 MM"
+  },
+  {
+    "id": 4,
+    "name": "Sunbeam",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Sunbeam is a bright, decorative piece that adds warmth and visual interest to interiors.",
+    "dimensions": "600 x 400 x 400 MM"
+  },
+  {
+    "id": 5,
+    "name": "Altura",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "tag": "bestseller",
+    "description": "Altura is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "1700 x 300 x 300 MM"
+  },
+  {
+    "id": 6,
+    "name": "Plantera",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "tag": "new",
+    "description": "Plantera is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "650 x 300 x 250 MM"
+  },
+  {
+    "id": 7,
+    "name": "Hanging Garden (Variant 1)",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "tag": "new",
+    "description": "Hanging Garden (Variant 1) is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "500 x 200 x 200 MM"
+  },
+  {
+    "id": 8,
+    "name": "Hanging Garden (Variant 2)",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "tag": "bestseller",
+    "description": "Hanging Garden (Variant 2) is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "350 x 200 x 200 MM"
+  },
+  {
+    "id": 9,
+    "name": "Sunny",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "tag": "new",
+    "description": "Sunny is a bright, decorative piece that adds warmth and visual interest to interiors.",
+    "dimensions": "1000 x 750 x 150 MM"
+  },
+  {
+    "id": 10,
+    "name": "Iron Sphere",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "tag": "luxury",
+    "description": "Iron Sphere is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "300 x 150 MM"
+  },
+  {
+    "id": 11,
+    "name": "Verdant Rise",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Verdant Rise is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "500 x 250 x 200 MM"
+  },
+  {
+    "id": 12,
+    "name": "Vistaz",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "tag": "luxury",
+    "description": "Vistaz is a geometric decorative element designed to be a focal point with clean lines and sculptural form.",
+    "dimensions": "550 x 550 x 150 MM"
+  },
+  {
+    "id": 13,
+    "name": "Green Perch",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Green Perch is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "800 x 300 x 250 MM"
+  },
+  {
+    "id": 14,
+    "name": "Leaf & Loom",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Leaf & Loom is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "600 x 500 x 170 MM"
+  },
+  {
+    "id": 15,
+    "name": "Flora Frame",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "tag": "premium",
+    "description": "Flora Frame is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "300 x 200 x 200 MM"
+  },
+  {
+    "id": 16,
+    "name": "Grow Station",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "tag": "premium",
+    "description": "Grow Station is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "650 x 500 x 450 MM"
+  },
+  {
+    "id": 17,
+    "name": "Stand Up & Grow",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Stand Up & Grow is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "700 x 650 x 250 MM"
+  },
+  {
+    "id": 18,
+    "name": "Nature Stage 1",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "tag": "new",
+    "description": "Nature Stage 1 is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "900 x 180 x 250 MM"
+  },
+  {
+    "id": 19,
+    "name": "Nature Stage 2",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Nature Stage 2 is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "900 x 400 x 500 MM"
+  },
+  {
+    "id": 20,
+    "name": "Purely Metal",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "tag": "luxury",
+    "description": "Purely Metal is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "850 x 350 x 250 MM"
+  },
+  {
+    "id": 21,
+    "name": "Iron Haven",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Iron Haven is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "1200 x 250 x 250 MM"
+  },
+  {
+    "id": 22,
+    "name": "Steel Scape",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "tag": "luxury",
+    "description": "Steel Scape is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "1200 x 700 x 250 MM"
+  },
+  {
+    "id": 23,
+    "name": "Steel Canvas",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Steel Canvas is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "1200 x 700 x 300 MM"
+  },
+  {
+    "id": 24,
+    "name": "Fern & Steel",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Fern & Steel is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "750 x 350 x 250 MM"
+  },
+  {
+    "id": 25,
+    "name": "Metal Muse",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "tag": "luxury",
+    "description": "Metal Muse is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "750 x 300 x 300 MM"
+  },
+  {
+    "id": 26,
+    "name": "Nature Stage 3",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "tag": "premium",
+    "description": "Nature Stage 3 is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "900 x 650 x 750 MM"
+  },
+  {
+    "id": 27,
+    "name": "Triangle Stand",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Triangle Stand is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "1230 x 900 x 280 MM"
+  },
+  {
+    "id": 28,
+    "name": "Eco Elevate",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "tag": "luxury",
+    "description": "Eco Elevate is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "1380 x 600 x 350 MM"
+  },
+  {
+    "id": 29,
+    "name": "Sprout Step",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Sprout Step is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "1550 x 400 x 250 MM"
+  },
+  {
+    "id": 30,
+    "name": "Pure Scape",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "tag": "bestseller",
+    "description": "Pure Scape is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "750 x 250 x 250 MM"
+  },
+  {
+    "id": 31,
+    "name": "Apex Holder",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "tag": "new",
+    "description": "Apex Holder is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "750 x 250 x 250 MM"
+  },
+  {
+    "id": 32,
+    "name": "Half Moon",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "tag": "new",
+    "description": "Half Moon is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "750 x 500 x 300 MM"
+  },
+  {
+    "id": 33,
+    "name": "Prism",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Prism is a bright, decorative piece that adds warmth and visual interest to interiors.",
+    "dimensions": "1100 x 1000 x 250 MM"
+  },
+  {
+    "id": 34,
+    "name": "Happy Nest",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Happy Nest is a cozy furniture-style piece crafted for comfort and a modern aesthetic.",
+    "dimensions": "1000 x 600 x 300 MM"
+  },
+  {
+    "id": 35,
+    "name": "Bloom (Set of 3)",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "tag": "premium",
+    "description": "Bloom (Set of 3) is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": [
+      "400 x 400 MM",
+      "450 x 450 MM",
+      "500 x 500 MM"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Verto (Set of 3)",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "tag": "bestseller",
+    "description": "Verto (Set of 3) is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": [
+      "500 x 260 x 125 MM",
+      "470 x 230 x 125 MM",
+      "440 x 200 x 125 MM"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Quara Ring",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "tag": "premium",
+    "description": "Quara Ring is a geometric decorative element designed to be a focal point with clean lines and sculptural form.",
+    "dimensions": "600 x 250 x 250 MM"
+  },
+  {
+    "id": 38,
+    "name": "Orbit",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "tag": "new",
+    "description": "Orbit is a bright, decorative piece that adds warmth and visual interest to interiors.",
+    "dimensions": "750 x 300 x 300 MM"
+  },
+  {
+    "id": 39,
+    "name": "Aurica",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Aurica is a bright, decorative piece that adds warmth and visual interest to interiors.",
+    "dimensions": "650 x 250 x 250 MM"
+  },
+  {
+    "id": 40,
+    "name": "Rooted Metal",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.59 AM.jpeg",
+    "tag": "premium",
+    "description": "Rooted Metal is a durable metal accent piece that brings industrial-chic character to living spaces and patios.",
+    "dimensions": "300 x 550 x 330 MM"
+  },
+  {
+    "id": 41,
+    "name": "Elevate",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Elevate is a functional stand that elevates plants or decor, built for sturdiness and minimalist style.",
+    "dimensions": "750 x 250 x 250 MM"
+  },
+  {
+    "id": 42,
+    "name": "Matrix",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.54 AM.jpeg",
+    "tag": "bestseller",
+    "description": "Matrix is a geometric decorative element designed to be a focal point with clean lines and sculptural form.",
+    "dimensions": "580 x 580 x 150 MM"
+  },
+  {
+    "id": 43,
+    "name": "Regal",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.55 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Regal is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "300 x 300 x 175 MM"
+  },
+  {
+    "id": 44,
+    "name": "Circa Bloom",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Circa Bloom is a stylish planter/display piece designed to showcase greenery indoors with a compact, modern footprint.",
+    "dimensions": "1200 x 650 x 250 MM"
+  },
+  {
+    "id": 45,
+    "name": "Florenza",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM (2).jpeg",
+    "tag": "luxury",
+    "description": "Florenza blends natural motifs with contemporary design to create an elegant accent for home and office.",
+    "dimensions": "1000 x 550 x 300 MM"
+  },
+  {
+    "id": 46,
+    "name": "Elva",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.56 AM.jpeg",
+    "tag": "premium",
+    "description": "Elva is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "1700 x 1000 x 600 MM"
+  },
+  {
+    "id": 47,
+    "name": "Zafira",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM (1).jpeg",
+    "tag": "luxury",
+    "description": "Zafira is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "1000 x 650 x 250 MM"
+  },
+  {
+    "id": 48,
+    "name": "Arrow Bow",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.57 AM.jpeg",
+    "tag": "bestseller",
+    "description": "Arrow Bow is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": "1000 x 750 x 250 MM"
+  },
+  {
+    "id": 49,
+    "name": "Zenvira (Set of 3)",
+    "img": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "url": "/mnt/data/products_extracted/WhatsApp Unknown 2025-11-19 at 11.21.40 AM/WhatsApp Image 2025-11-19 at 10.29.58 AM (1).jpeg",
+    "tag": "bestseller",
+    "description": "Zenvira (Set of 3) is a thoughtfully designed home decor item that balances form and function for modern interiors.",
+    "dimensions": [
+      "800 x 300 x 240 MM",
+      "650 x 300 x 240 MM",
+      "500 x 300 x 240 MM"
+    ]
+  }
+]

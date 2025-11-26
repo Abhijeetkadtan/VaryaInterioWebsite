@@ -1,0 +1,110 @@
+/* BACKGROUND SECTION */
+.stats-wrapper {
+  width: 100%;
+  background: #ff5f56; /* Pixel-perfect red shade */
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+  /* Setting a fixed height is often problematic for responsiveness. 
+     We rely on content padding now. */
+  min-height: 380px;
+  display: flex; /* Use flex for vertical centering of content */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TITLE */
+.stats-title {
+  font-size: 45px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.stats-subtitle {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 60px;
+}
+
+/* STATS ROW (horizontal center) */
+.stats-row {
+  display: flex;
+  /* Adjust to center content and use a fluid gap */
+  justify-content: center; 
+  gap: 80px; /* Reduced fixed gap for better sizing */
+  max-width: 1200px; /* Constrain horizontal spread on large screens */
+  width: 100%;
+}
+
+/* EACH STAT BOX */
+.stat-box {
+  text-align: center;
+  /* Allow boxes to shrink but not wrap unless absolutely necessary */
+  flex: 1 1 0; 
+  min-width: 150px; /* Ensure a minimum size */
+}
+
+/* BIG NUMBER */
+.stat-number {
+  font-size: 70px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* LABEL */
+.stat-label {
+  font-size: 20px;
+  opacity: 0.95;
+  /* Removed fixed max-width to allow labels to span full width of stat-box */
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .stats-wrapper {
+    padding: 60px 15px;
+  }
+  
+  .stats-title {
+    font-size: 36px;
+  }
+
+  .stats-subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .stats-row {
+    /* Switch back to a tight horizontal row on smaller mobile phones 
+       to prevent stacking, allowing horizontal scroll if needed, but 
+       using flex-basis to fit three items side-by-side. */
+    flex-wrap: nowrap; /* Prevent wrapping */
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .stat-box {
+    /* Give each box a fixed minimum width to fit 3 in a row */
+    min-width: 100px; 
+    flex-basis: 30%;
+  }
+
+  .stat-number {
+    font-size: 48px; /* Slightly larger than original mobile setting */
+  }
+  
+  .stat-label {
+    font-size: 14px; /* Smaller font for long labels */
+  }
+}
+
+/* Extra small mobile adjustments */
+@media (max-width: 450px) {
+    .stat-number {
+        font-size: 30px;
+    }
+    .stats-row {
+        gap: 15px;
+    }
+}

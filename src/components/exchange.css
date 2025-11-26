@@ -1,0 +1,116 @@
+/* MAIN WRAPPER */
+.exchange-wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: 70px auto;
+  padding: 0 20px; /* Add horizontal padding for responsiveness */
+  padding-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  /* 💥 FIX 1: Removed fixed height, using min-height instead */
+  min-height: 400px;
+  background: #F5EFE8; /* soft beige box on right side */
+}
+
+/* LEFT IMAGE */
+.exchange-image-wrap {
+  flex: 1;
+}
+
+.exchange-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT CONTENT */
+.exchange-content {
+  flex: 1;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.exchange-title {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #3B3734;
+  margin-bottom: 15px;
+}
+
+.exchange-subtext {
+  font-size: 18px;
+  color: #5A5652;
+  margin-bottom: 40px;
+}
+
+/* BUTTON */
+.exchange-btn {
+  padding: 14px 40px;
+  font-size: 18px;
+  background: white;
+  border: 2px solid #3B3734;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #3B3734;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.12);
+  /* Ensure button doesn't stretch past content width */
+  align-self: flex-start; 
+}
+
+.exchange-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ------------------------------------- */
+/* RESPONSIVE BREAKPOINTS */
+/* ------------------------------------- */
+
+/* Tablet/Mobile (Max 900px) - Stacked Layout */
+@media (max-width: 900px) {
+  .exchange-wrapper {
+    /* 💥 FIX 2: Reset height for stacking */
+    height: auto; 
+    min-height: auto;
+    flex-direction: column;
+    padding: 0 0 40px 0; /* Adjust vertical padding */
+    margin: 40px auto;
+  }
+  
+  .exchange-image-wrap {
+    /* 💥 FIX 3: Reduce image height on mobile so it doesn't dominate the screen */
+    height: 250px; 
+    /* Ensures the image fills the width of its wrapper */
+    width: 100%; 
+  }
+
+  .exchange-content {
+    padding: 30px 20px; /* Reduced padding for mobile */
+    text-align: center; /* Center content */
+    align-items: center; /* Center button and text */
+  }
+
+  .exchange-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  .exchange-subtext {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .exchange-btn {
+    padding: 12px 30px;
+    font-size: 16px;
+    align-self: center;
+    /* EDIT: Make button nearly full-width for mobile UX */
+    width: 90%; 
+    max-width: 300px; /* Prevent it from becoming too wide on large tablets */
+  }
+}

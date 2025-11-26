@@ -1,0 +1,225 @@
+.cat-section {
+  width: 100%;
+  background: #faf6f2;
+  padding: 70px 0;
+}
+
+.cat-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Title */
+.cat-title {
+  font-size: 44px;
+  font-weight: 300;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* Tabs Wrapper */
+.cat-tabs-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  /* Add padding to the wrapper to prevent tabs from touching screen edges on mobile */
+  padding: 0 10px; 
+}
+
+/* Tabs Container */
+.cat-tabs {
+  position: relative;
+  display: flex;
+  background: #ffffff;
+  border: 1px solid #e5e5e4;
+  border-radius: 14px;
+  /* 💥 FIX 1: Allow tabs to overflow horizontally on small screens */
+  overflow-x: auto; 
+  overflow-y: hidden;
+  /* Ensure this container doesn't stretch wider than its content on mobile */
+  max-width: 100%; 
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.cat-tabs::-webkit-scrollbar {
+  display: none !important;
+}
+
+
+.cat-tab {
+  /* Default Desktop size */
+  min-width: 164px; 
+  width: 164px;
+  height: 52px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0; /* Prevents tabs from shrinking on mobile */
+}
+
+.cat-tab.active {
+  color: #d64030;
+}
+
+.cat-underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  /* Default Desktop size */
+  width: 164px; 
+  background: #d64030;
+  border-radius: 3px;
+  transition: transform 0.3s ease;
+}
+
+/* Horizontal scroll row */
+.cat-scroll {
+  display: flex;
+  flex-wrap: nowrap; 
+  gap: 50px;
+  overflow-x: auto; 
+  overflow-y: hidden;
+  padding: 14px 0 30px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch; 
+  scrollbar-width: none;
+}
+
+.cat-scroll::-webkit-scrollbar {
+  display: none !important; 
+}
+
+
+/* PREMIUM CARD */
+.premium-card {
+  min-width: 340px;
+  width: 340px;
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.07);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  snap-align: start;
+  text-decoration: none;
+}
+
+.premium-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 45px rgba(0,0,0,0.16);
+}
+
+/* IMAGE */
+.premium-img-wrap {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 22px 22px 0 0;
+}
+
+.premium-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.premium-card:hover img {
+  transform: scale(1.08);
+}
+
+/* INFO */
+.premium-info {
+  padding: 20px;
+}
+
+.premium-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 14px;
+}
+
+.premium-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.premium-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #d64030;
+}
+
+.premium-arrow {
+  width: 22px;
+  height: 22px;
+  color: #d64030;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: all 0.3s ease;
+}
+
+.premium-card:hover .premium-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+/* ---------------- MOBILE RESPONSIVE FIXES ---------------- */
+@media (max-width: 768px) {
+  .cat-section {
+    padding: 40px 0; /* Reduced vertical padding */
+  }
+  
+  .cat-title {
+    font-size: 32px; /* Smaller title font */
+    margin-bottom: 30px;
+  }
+  
+  /* 💥 FIX 2: Tighter sizing for the tabs on mobile */
+  .cat-tab {
+    min-width: 130px; /* Reduced width */
+    width: 130px;
+    height: 44px; /* Reduced height */
+    font-size: 14px; /* Smaller font */
+  }
+
+  .cat-underline {
+    width: 130px; /* Underline must match new tab width */
+  }
+  
+  /* Update the tab transition in React to use the new width: 130px 
+     (This must be done manually in the React component's inline style, 
+      but the CSS reflects the necessary sizing change) */
+
+  /* 💥 FIX 3: Tighter sizing for the cards on mobile scroll */
+  .cat-scroll {
+    gap: 20px; /* Reduced gap */
+    padding: 10px 0 20px;
+  }
+  
+  .premium-card {
+    min-width: 280px; /* Reduced card width */
+    width: 280px;
+    border-radius: 16px;
+  }
+  
+  .premium-img-wrap {
+    height: 200px; /* Reduced image height */
+  }
+
+  .premium-info {
+    padding: 15px; /* Reduced padding inside card */
+  }
+  
+  .premium-name, .premium-price {
+    font-size: 16px; /* Reduced font size */
+  }
+}

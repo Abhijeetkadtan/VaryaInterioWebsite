@@ -1,0 +1,87 @@
+/* MAIN WRAPPER (ALWAYS SIDE-BY-SIDE) */
+.collections-wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  gap: 25px;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* EACH CARD */
+.collection-card {
+  position: relative;
+  width: 40%;
+  height: 660px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* IMAGE */
+.collection-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* GLASS CARD */
+.glass-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 65%;
+  transform: translate(-50%, -50%);
+  padding: 28px;
+  text-align: center;
+  color: white;
+
+  /* REAL GLASS EFFECT */
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(18px);
+  
+  border-radius: 15px;
+}
+
+/* TEXT STYLING */
+.subtext {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.cta {
+  font-size: 18px;
+  text-decoration: underline;
+  margin-bottom: 6px;
+}
+
+.location {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* MOBILE FIX */
+@media (max-width: 900px) {
+  .collections-wrapper {
+    flex-direction: column;
+  }
+
+  .collection-card {
+    width: 100%;
+    height: 500px;
+  }
+
+  .glass-box {
+    width: 75%;
+  }
+}

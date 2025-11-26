@@ -1,0 +1,113 @@
+.footer-wrapper {
+  background: #3A3333;
+  color: #d9d9d9;
+  padding: 60px 70px;
+}
+
+/* TOP SECTION */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.footer-logo {
+  font-size: 48px;
+  font-weight: 700;
+  color: #ff594c;
+  margin-bottom: 20px;
+}
+
+/* SOCIAL ICONS */
+.footer-social-row { display: flex; gap: 12px; }
+.footer-icon {
+  width: 38px; height: 38px;
+  background: #4a4343;
+  border: 1px solid #666;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 6px;
+}
+
+/* DESKTOP GRID (unchanged) */
+.desktop-only { display: block; }
+.mobile-only { display: none; }
+
+.footer-links-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 200px);
+  gap: 40px;
+}
+
+.footer-heading { 
+  font-size: 20px; 
+  margin-bottom: 14px; 
+  color: #fff; 
+}
+
+.footer-links-grid p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* DIVIDER */
+.footer-divider {
+  border: none;
+  border-top: 1px solid #777;
+  margin: 40px 0;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-bottom-block { width: 48%; }
+
+.footer-copy {
+  text-align: right;
+  margin-top: 40px;
+  color: #ccc;
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 900px) {
+  .desktop-only { display: none; }
+  .mobile-only { display: block; }
+
+  .footer-wrapper { padding: 40px 20px; }
+  .footer-top { flex-direction: column; gap: 40px; }
+
+  /* Accordion */
+  .accordion-section {
+    border-bottom: 1px solid #555;
+    padding: 12px 0;
+  }
+
+  .accordion-header {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .accordion-header h4 {
+    font-size: 20px;
+    color: #fff;
+  }
+
+  .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.25s ease;
+  }
+
+  .accordion-content.open {
+    max-height: 300px;
+    margin-top: 10px;
+  }
+
+  .footer-bottom { flex-direction: column; }
+  .footer-bottom-block { width: 100%; }
+  .footer-copy { text-align: center; }
+}

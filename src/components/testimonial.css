@@ -1,0 +1,101 @@
+/* MAIN WRAPPER */
+.testimonial-wrapper {
+  width: 100%;
+  max-width: 1450px;
+  margin: 50px auto;
+}
+
+/* HORIZONTAL SCROLL TRACK */
+.testimonial-scroll {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px 0;
+}
+
+.testimonial-scroll::-webkit-scrollbar {
+  display: none; /* hide scrollbar */
+}
+
+/* CARD BASE STYLE */
+.testimonial-card {
+  min-width: 450px;
+  max-width: 450px;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e6e6e6;
+  background: white;
+  transition: 0.3s ease;
+  flex-shrink: 0;
+}
+
+/* QUOTE ICON */
+.quote-mark {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: #e0d5c5;
+}
+
+/* TEXT */
+.testimonial-text {
+  font-size: 19px;
+  line-height: 1.5;
+  color: #7a7a7a;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* AUTHOR */
+.testimonial-author {
+  font-size: 15px;
+  color: #6f6f6f;
+}
+
+/* ACTIVE CARD HIGHLIGHT */
+.testimonial-card.active {
+  background: #f7f0e8;
+  border: none;
+  box-shadow: 0px 2px 25px rgba(255, 89, 79, 0.25);
+}
+
+.testimonial-card.active .testimonial-text {
+  color: #ff5f56;
+  font-weight: 600;
+}
+
+.testimonial-card.active .quote-mark {
+  color: #e6d8c7;
+}
+
+/* INDICATOR BAR */
+.indicator-bar {
+  width: 60%;
+  height: 3px;
+  background: #e0e0e0;
+  margin: 40px auto 0 auto;
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.indicator-active {
+  position: absolute;
+  height: 3px;
+  background: #ff6158;
+  border-radius: 5px;
+  transition: left 0.25s ease;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .testimonial-card {
+    min-width: 85%;
+    max-width: 85%;
+  }
+
+  .indicator-bar {
+    width: 80%;
+  }
+}

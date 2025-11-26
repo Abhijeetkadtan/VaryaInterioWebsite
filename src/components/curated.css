@@ -1,0 +1,152 @@
+/* SECTION */
+.curated-section {
+  background-color: #f9f6f3;
+  width: 100%;
+  padding-top: 48px;
+  padding-bottom: 48px;
+  font-family: Inter, sans-serif;
+}
+
+/* CENTERED CONTAINER */
+.curated-container {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  text-align: center; /* Centers tabs */
+}
+
+/* ============================= */
+/*          TABS SECTION         */
+/* ============================= */
+
+.curated-tabs-wrapper {
+  display: flex;
+  justify-content: center;  /* CENTER TABS */
+  margin-bottom: 48px;
+}
+
+.curated-tabs-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid #E5E5E4;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0;
+  width: fit-content;
+  margin: 0 auto;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.12);
+}
+
+.curated-tab-btn {
+  width: 186px;
+  height: 54px;
+  font-size: 17px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #18191B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s ease;
+}
+
+.curated-tab-btn.active {
+  color: #c1583d;
+}
+
+/* Indicator Bar */
+.curated-tab-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 186px;
+  height: 3px;
+  background: #c1583d;
+  border-radius: 4px 4px 0 0;
+  transition: transform 0.3s ease;
+}
+
+/* ============================= */
+/*          CARD ROW             */
+/* ============================= */
+
+.curated-cards-row {
+  display: flex;
+  gap: 26px;
+  overflow-x: auto;              /* 🔥 Enable horizontal scroll */
+  padding-left: 50px;
+  padding-right: 50px;
+  scrollbar-width: none;         /* Firefox hide */
+}
+
+.curated-cards-row::-webkit-scrollbar {
+  display: none;                 /* Chrome hide */
+}
+
+
+/* ========================================= */
+/*              MOBILE BREAKPOINT            */
+/* ========================================= */
+
+@media (max-width: 768px) {
+
+  /* Container */
+  .curated-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    text-align: center;
+  }
+
+  /* Tabs wrapper stays centered but becomes scrollable */
+  .curated-tabs-wrapper {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .curated-tabs-wrapper::-webkit-scrollbar {
+    display: none; /* Chrome */
+  }
+
+  /* Tab box becomes inline-flex so it can scroll */
+  .curated-tabs-box {
+    display: inline-flex;
+    width: max-content;
+    margin: 0 auto;
+  }
+
+  /* Tab buttons — reduce size */
+  .curated-tab-btn {
+    width: 150px;
+    height: 48px;
+    font-size: 15px;
+  }
+
+  /* Active indicator shrinks with tabs */
+  .curated-tab-indicator {
+    width: 150px;
+  }
+
+  /* PRODUCT CARD ROW */
+  .curated-cards-row {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 20px;
+    padding-left: 0;
+    padding-right: 0;
+    scroll-snap-type: x mandatory;
+  }
+
+  .curated-cards-row > * {
+    scroll-snap-align: center;
+    min-width: 80%;
+  }
+}

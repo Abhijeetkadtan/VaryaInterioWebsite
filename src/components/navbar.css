@@ -1,0 +1,228 @@
+:root {
+  --accent: #ff5a52;
+}
+
+/* MAIN WRAPPER */
+.nav-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  background: transparent;
+  transition: all 0.3s ease;
+  font-family: "Inter", sans-serif;
+}
+
+/* SCROLLED OR NON-HOME */
+.nav-wrapper.nav-dark,
+.nav-wrapper.nav-nonhome {
+  background: #fff;
+}
+
+/* ---------------- TOP ROW (Desktop Layout - Original Code) ---------------- */
+.nav-top {
+  /* This is the original desktop flex layout */
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 18px 60px;
+  position: relative;
+}
+
+/* TABS (Desktop Default) */
+.nav-left-tabs {
+  /* Desktop: Position Absolute is needed */
+  position: absolute;
+  left: 60px;
+  display: flex;
+  gap: 10px;
+}
+
+.tab {
+  padding: 10px 24px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  cursor: pointer;
+  color: inherit;
+}
+
+.tab.active {
+  background: var(--accent);
+  color: white !important;
+}
+
+/* LOGO CENTER (Desktop Default) */
+.nav-logo {
+  /* Desktop: Position Absolute is needed */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ICONS (Desktop Default) */
+.nav-icons {
+  /* Desktop: Position Absolute is needed */
+  position: absolute;
+  right: 60px;
+  display: flex;
+  gap: 28px;
+}
+
+/* ICONS */
+.icon-btn {
+  background: transparent;
+  border: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Default white icons (home transparent top) */
+.icon-btn svg {
+  stroke: white !important;
+  fill: none !important;
+  transition: stroke 0.3s ease;
+}
+
+/* Black icons on dark or non-home pages (Desktop Scrolled or Other Page) */
+.nav-wrapper.nav-dark .icon-btn svg,
+.nav-wrapper.nav-nonhome .icon-btn svg {
+  stroke: #000 !important;
+}
+
+/* Fix 1: Hide hamburger on desktop. Default is display: none. */
+.menu-toggle-btn {
+    display: none; 
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+
+/* ---------------- MENU LINKS (Desktop Default) ---------------- */
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  padding: 16px 0;
+  color: inherit;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-menu a {
+  color: inherit !important;
+  font-size: 18px;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: 0.25s ease;
+}
+
+/* ACTIVE NAV LINK */
+.nav-menu a.active-link {
+  color: var(--accent) !important;
+  font-weight: 600;
+}
+
+/* DIVIDER */
+.nav-line {
+  height: 1px;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+/* ---------------- MOBILE RESPONSIVENESS FIXES (Breakpoint: 900px) ---------------- */
+/* ALL POSITIONING CHANGES ARE STRICTLY WITHIN THIS BLOCK */
+@media (max-width: 900px) {
+    
+  /* Redefine nav-top for mobile using flex and space-between */
+  .nav-top {
+    padding: 16px 24px;
+    /* This ensures Hamburger, Logo, and Icons are spread */
+    justify-content: space-between !important; 
+    position: relative; 
+    flex-wrap: nowrap; 
+    min-height: 70px; 
+  }
+
+  /* Show the hamburger button on mobile */
+  .menu-toggle-btn {
+    display: flex; 
+    position: static !important; /* CRITICAL: Reset absolute positioning for mobile flow */
+    flex-shrink: 0;
+  }
+  
+  /* Hide the tabs completely */
+  .nav-left-tabs {
+    display: none !important; 
+    position: static !important; 
+    left: auto !important;
+  }
+  
+  /* CRITICAL FIX FOR LOGO: Reset positioning */
+  .nav-logo {
+    position: static !important; /* CRITICAL: Reset absolute positioning for mobile flow */
+    transform: none !important; 
+    flex-grow: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 !important;
+  }
+  
+  /* CRITICAL FIX FOR ICONS: Reset positioning */
+  .nav-icons {
+    position: static !important; /* CRITICAL: Reset absolute positioning for mobile flow */
+    right: auto !important;
+    gap: 15px; 
+    flex-shrink: 0; 
+  }
+  
+  /* Ensure all icons are black against the white mobile background */
+  .nav-wrapper.nav-dark .icon-btn svg,
+  .nav-wrapper.nav-nonhome .icon-btn svg,
+  .menu-toggle-btn svg {
+      stroke: #000 !important; 
+  }
+
+  /* MOBILE MENU LINKS */
+  .nav-menu {
+    display: none; 
+    flex-direction: column;
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    width: 100%;
+    background: #ffffff; 
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #000000 !important;
+  }
+
+  /* Show menu when 'menu-open' class is applied */
+  .nav-menu.open {
+    display: flex;
+  }
+  
+  .nav-menu a {
+    padding: 12px 20px;
+    font-size: 16px;
+    text-align: center;
+    width: 100%;
+  }
+
+  /* Hide the bottom divider when the menu is closed on mobile */
+  .nav-wrapper .nav-line:last-of-type {
+      display: none;
+  }
+}
